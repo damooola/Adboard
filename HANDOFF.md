@@ -22,3 +22,9 @@ Open the local preview on desktop and mobile, review the visual direction with t
 
 ## Git setup — 2026-12-17
 Initialised a local repository on `main` at the user’s request and prepared the initial prototype commit, including shared records. Reviewed tracked file candidates and existing ignore rules; no credentials or environment files are included. No remote configured or push performed. Next task remains browser review of the prototype.
+
+## Push attempt — 2026-12-17
+User requested a push. Confirmed clean working tree, no Git remote, and working GitHub authentication. Proposed creating a private Adboard repository on the signed-in account. Automatic approval review rejected repository creation and push because the destination and source export were not explicitly approved. No repository was created and nothing was pushed. Next action: obtain explicit destination approval, then create the private repository and push main.
+
+## Public repository — 2026-12-17
+User explicitly approved public visibility for the proposed destination. Created https://github.com/damooola/Adboard as a public repository and pushed the initial prototype to main. Origin configured; main tracks origin/main. The earlier push blocker is resolved. No application code changed. Next task remains desktop/mobile browser review.

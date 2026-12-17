@@ -19,3 +19,6 @@
 - Store prototype interests, reward history and campaign drafts in browser localStorage. Never rely on this for real funding or reward eligibility.
 - Simulate viewing with visible-tab countdowns on static demo creatives. One reward per demo ad per local browser state; no real video validation.
 - Advertiser campaigns are saved drafts only. Reporting and campaign delivery remain unimplemented rather than displaying invented live metrics.
+
+## Repository visibility — 2026-12-17
+- User approved publishing this prototype and its shared project records in the public GitHub repository https://github.com/damooola/Adboard.
